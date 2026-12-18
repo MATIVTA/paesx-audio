@@ -12,3 +12,5 @@ Se sirven por GitHub Pages para que la app pueda pedirlos por URL absoluta.
 ## Pista 16-bit de aventura
 
 - snes-aventura.m4a: "SNES Adventure" de Pro Sensory (OpenGameArt, CC0 1.0). Original sin editar, recodificado a AAC-LC 64 kbps con el índice adelante.
+
+- snes-battle.m4a: "SNES RPG Battle Theme Kinda" de Spring Spring (OpenGameArt, CC0 1.0). Original sin editar, AAC-LC 64 kbps con el índice adelante. Ritmo rápido de fábrica y batería de consola.
